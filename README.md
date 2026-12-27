@@ -55,9 +55,9 @@ I aim to examine how governments distribute financial resources and how their sp
 
 ---
 ## **References and Data Sources**
-**Dataset:** [World Governments Expenditure Dataset (2000-2021)](https://www.kaggle.com/datasets/adamgrey88/world-governments-expenditure-dataset-2000-2021)
-**Dataset Provider:** Adam_Grey on Kaggle
-**License:** CCO: Public Domain
-**Original Source:** [United Nations Conference on Trade and Development (UNCTAD)](https://unctadstat.unctad.org/datacentre/)
+- **Dataset:** [World Governments Expenditure Dataset (2000-2021)](https://www.kaggle.com/datasets/adamgrey88/world-governments-expenditure-dataset-2000-2021)
+- **Dataset Provider:** Adam_Grey on Kaggle
+- **License:** CCO: Public Domain
+- **Original Source:** [United Nations Conference on Trade and Development (UNCTAD)](https://unctadstat.unctad.org/datacentre/)
 
 ---
