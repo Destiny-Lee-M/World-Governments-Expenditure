@@ -11,12 +11,12 @@ I aim to examine how governments distribute financial resources and how their sp
 - Sectoral resource allocation
 - Healthcare expenditure during Covid-19
 - Pandemic spending trends
-- 
+
 ---
 ## **Dataset Information**
-**Countries:** 96
-**Sectors:** 20
-**Timespan:** 2000-2021
+- **Countries:** 96
+- **Sectors:** 20
+- **Timespan:** 2000-2021
 
 ---
 ## **Methodology**
