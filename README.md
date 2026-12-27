@@ -2,6 +2,7 @@
 <h4 align='center'>2000-2021</h4>
 
 ## **Overview**
+
 I aim to examine how governments distribute financial resources and how their spending priorities change over time by analyzing the expenditure patterns across different countries and sectors. A focus of this analysis is examining shifts in the distribution of financial resources during the COVID-19 pandemic.
 ---
 ## **Research Objectives**
