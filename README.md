@@ -52,7 +52,7 @@ I aim to examine how governments distribute financial resources and how their sp
   - Development environment
 - **Github**
   - Project documentation
-  - 
+
 ---
 ## **References and Data Sources**
 **Dataset:** [World Governments Expenditure Dataset (2000-2021)](https://www.kaggle.com/datasets/adamgrey88/world-governments-expenditure-dataset-2000-2021)
